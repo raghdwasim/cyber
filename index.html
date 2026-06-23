@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DARKBYTE CYBER SECURITY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar">
+  <div class="logo">DARK<span>BYTE</span></div>
+
+  
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#stats">Stats</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+    
+  </ul>
+
+
+  <button class="btn">Secure Access</button>
+</header>
+
+<!-- HERO -->
+
+  <section id="home" class="hero">
+  <div class="overlay"></div>
+
+  <h1 class="glitch" data-text="NEXT-GEN CYBER DEFENSE">
+    NEXT-GEN CYBER DEFENSE
+  </h1>
+
+  <p>
+    Advanced AI-powered cybersecurity solutions protecting global digital infrastructure 24/7.
+  </p>
+
+  <div class="hero-btns">
+    <button>Explore Platform</button>
+    <button class="outline"
+    onclick="document.getElementById('cyber-live').scrollIntoView({behavior:'smooth'})">
+      cyber-live
+    </button>
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+  <section id="services" class="services">
+
+  <h2>Security Services</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>AI Firewall</h3>
+      <p>Self-learning firewall that adapts to emerging cyber threats in real time.</p>
+    </div>
+
+    <div class="card">
+      <h3>Threat Intelligence</h3>
+      <p>Global monitoring system tracking malicious activity across the dark web.</p>
+    </div>
+
+    <div class="card">
+      <h3>Penetration Testing</h3>
+      <p>Simulated cyber attacks to identify system vulnerabilities before hackers do.</p>
+    </div>
+
+    <div class="card">
+      <h3>Cloud Security</h3>
+      <p>End-to-end encrypted cloud infrastructure protection and monitoring.</p>
+    </div>
+
+    <div class="card">
+      <h3>Incident Response</h3>
+      <p>Rapid automated response system to neutralize active cyber threats.</p>
+    </div>
+
+    <div class="card">
+      <h3>Zero Trust System</h3>
+      <p>Strict identity verification for every user and device access attempt.</p>
+    </div>
+
+  </div>
+
+</section>
+
+
+  <section id="stats" class="stats">
+
+  <div>
+    <h1 class="counter" data-target="14290">0</h1>
+    <p>Blocked Attacks</p>
+  </div>
+
+  <div>
+    <h1 class="counter" data-target="560">0</h1>
+    <p>Enterprise Clients</p>
+  </div>
+
+  <div>
+    <h1 class="counter" data-target="99">0</h1>
+    <p>Uptime %</p>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+  <div class="text">
+   <br><br><br><br><h2>About DARKBYTE</h2>
+  <p>
+  We are more than a cybersecurity company.<br><br>
+
+  We are architects of digital trust,
+  building resilience in a world shaped by uncertainty
+  and constant technological evolution.<br><br>
+
+  Through advanced intelligence, real-time threat monitoring,
+  and enterprise-grade security strategies,
+  we empower organizations to innovate without fear
+  and grow without compromise.<br><br>
+
+  Our mission extends beyond protecting systems and networks.
+  We safeguard reputations, preserve opportunities,
+  and ensure business continuity when it matters most.<br><br>
+
+  We believe that security should never limit ambition.
+  It should inspire confidence, enable transformation,
+  and become the silent force behind progress.<br><br>
+
+  Because the future belongs to those who move forward boldly,
+  knowing they are prepared for whatever comes next.
+</p>
+  </div>
+
+  <div class="box">
+    <div class="pulse"></div>
+  </div>
+
+</section>
+
+<section class="hero">
+
+<!-- هنا الصق LIVE SECTION -->
+ <!-- ================= CYBER LIVE SECTION START ================= -->
+
+ <section id="cyber-live">
+
+<style>
+#cyber-live{
+  position:relative;
+  width:100%;
+  height:600px;
+  background:#050010;
+  overflow:hidden;
+  border-top:1px solid #2b0a4a;
+  border-bottom:1px solid #2b0a4a;
+  font-family:monospace;
+}
+
+/* GRID */
+#cyber-live .grid{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size:40px 40px;
+  z-index:0;
+}
+
+/* CANVAS */
+#cyberCanvas{
+  position:absolute;
+  width:100%;
+  height:100%;
+  z-index:1;
+}
+
+/* PANELS */
+#cyber-live .panel{
+  position:absolute;
+  z-index:2;
+  background:rgba(18,0,34,0.8);
+  border:1px solid #2b0a4a;
+  padding:10px;
+  color:white;
+}
+
+/* LEFT AI */
+#aiBox{
+  left:10px;
+  bottom:10px;
+  width:250px;
+  height:120px;
+  overflow:auto;
+  font-size:11px;
+}
+
+/* RIGHT LOGS */
+#logBox{
+  right:10px;
+  top:10px;
+  width:250px;
+  height:80%;
+  overflow:auto;
+  font-size:11px;
+}
+
+/* TOP STATUS */
+#statusBar{
+  top:10px;
+  left:10px;
+  padding:5px 10px;
+  color:#00ff99;
+  border:1px solid #00ff99;
+  animation:blink 1s infinite;
+}
+
+@keyframes blink{
+  50%{opacity:0.3;}
+}
+
+.log{
+  border-left:2px solid #b026ff;
+  padding:4px;
+  margin:4px 0;
+}
+</style>
+
+<div class="grid"></div>
+
+<div id="statusBar" class="panel">● LIVE CYBER SYSTEM</div>
+
+<div id="aiBox" class="panel"></div>
+<div id="logBox" class="panel"></div>
+
+<canvas id="cyberCanvas"></canvas>
+
+<script>
+const canvas = document.getElementById("cyberCanvas");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = 600;
+
+/* NODES */
+let nodes = [];
+
+for(let i=0;i<100;i++){
+  nodes.push({
+    x: Math.random()*canvas.width,
+    y: Math.random()*canvas.height,
+    vx:(Math.random()-0.5)*2,
+    vy:(Math.random()-0.5)*2,
+    infected: Math.random()<0.2
+  });
+}
+
+/* AI + LOG */
+const aiBox = document.getElementById("aiBox");
+const logBox = document.getElementById("logBox");
+
+const aiMsgs=[
+"Scanning network...",
+"Analyzing threats...",
+"Deploying firewall...",
+"Monitoring global nodes...",
+"Defense system active..."
+];
+
+const logs=[
+"Blocked intrusion attempt",
+"Node infection detected",
+"Threat neutralized",
+"Firewall updated",
+"Suspicious packet dropped"
+];
+
+/* DRAW */
+function draw(){
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+
+  for(let n of nodes){
+
+    n.x+=n.vx;
+    n.y+=n.vy;
+
+    if(n.x<0||n.x>canvas.width) n.vx*=-1;
+    if(n.y<0||n.y>canvas.height) n.vy*=-1;
+
+    /* spread */
+    if(n.infected){
+      nodes.forEach(m=>{
+        let dx=n.x-m.x;
+        let dy=n.y-m.y;
+        let d=Math.sqrt(dx*dx+dy*dy);
+
+        if(d<60 && Math.random()>0.97){
+          m.infected=true;
+        }
+      });
+    }
+
+    ctx.beginPath();
+    ctx.arc(n.x,n.y,2,0,Math.PI*2);
+    ctx.fillStyle = n.infected ? "red" : "#b026ff";
+    ctx.fill();
+  }
+
+  requestAnimationFrame(draw);
+}
+
+/* AI STREAM */
+setInterval(()=>{
+  aiBox.innerHTML += ">> " + aiMsgs[Math.floor(Math.random()*aiMsgs.length)] + "<br>";
+  aiBox.scrollTop = aiBox.scrollHeight;
+},1200);
+
+/* LOG STREAM */
+setInterval(()=>{
+  const div=document.createElement("div");
+  div.className="log";
+  div.textContent="[LIVE] "+logs[Math.floor(Math.random()*logs.length)];
+  logBox.prepend(div);
+
+  if(logBox.children.length>20){
+    logBox.removeChild(logBox.lastChild);
+  }
+},900);
+
+draw();
+</script>
+
+
+</section>
+<!-- ================= CYBER LIVE SECTION END ================= -->
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+  <h2>Contact Secure Node</h2>
+
+  <form>
+    <input type="text" placeholder="Full Name">
+    <input type="email" placeholder="Email Address">
+    <textarea placeholder="Your message..."></textarea>
+    <button type="submit">Send Secure Message</button>
+  </form>
+
+</section>
+
+<footer>
+  © 2026 DARKBYTE CYBER SECURITY • All systems encrypted
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
